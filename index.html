@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" 
+          content="width=device-width,
+                   initial-scale=1.0" />
+    <link rel="stylesheet"
+          href="style.css" />
+    <title>Code Quiz</title>
+</head>
+<body>
+    <div class="containerNew">
+        <header>
+            <div>
+                <a href="./highscore.html">
+                    <button class="scores-header" 
+                            id="view-high-scores">
+                       Best of luck !
+                    </button>
+                </a>
+            </div>
+            <div class="timer">
+                <p>
+                    Time:
+                    <span id="timer">
+                        
+                    </span>
+                </p>
+            </div>
+        </header>
+
+        <main class="quiz">
+            <div id="quiz-start">
+                <div class="landing" 
+                     id="start-screen">
+                    <h1 id="top">
+                       QUIZ MASTER
+                    </h1>
+                    <h2>
+                        GK Quiz Challenge
+                    </h2>
+                    <p>
+                    "Greetings to everyone!Welcome to this esteemed platform where brillance collides with knowledge".   
+                    </p> <br>
+                    <br>
+                    <button id="start">
+                        Start Quiz
+                    </button>
+                </div>
+            </div>
+
+            <div class="hide" id="questions">
+                <h2 id="question-words"></h2>
+                <div class="options" id="options">
+                </div>
+            </div>
+
+            <div class="hide" id="quiz-end">
+            <centre><h1>All Done!</h1>
+                <h2>Remaining Time:
+                    <span id="score-final">
+                    </span>
+                </h2>
+                <h3>
+                    Please enter your name:
+                    <input type="text" 
+                           id="name" 
+                           max="3" />
+                           <br>
+                    <button id="submit-score">
+                        Submit
+                    </button> <br>
+                   <b> <h4> Don't quit,try again with all your might!</h4></b>
+                   <button id="retry-button">Retry</button>
+                </h3></centre>
+            </div>
+            <div class="hide" id="questions2">
+                <h2 id="question2-words"></h2>
+                <div class="options" id="options">
+                </div>
+            </div>
+            <div id="feedback" 
+                 class="feedback hide">
+<div class="final-score-container">
+    <p>Final score:<span id="final-score">0</span></p>
+</div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>

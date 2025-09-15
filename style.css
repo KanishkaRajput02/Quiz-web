@@ -1,0 +1,157 @@
+* Style.css */
+
+ * {
+     font-family: Georgia, Times, "Times New Roman", serif;
+ }
+ .containerNew{
+    background-color:rgb(213, 207, 213)  ;
+    color: rgb(21, 17, 17);
+    font-family: "poppins",sans-serif;
+    
+} 
+body{
+    background-color:rgb(213, 207, 213) ;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+   background-image: url("image1.jpg" );
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+    font-family: "poppins",sans-serif;
+    
+}
+ .quiz,
+ .scores {
+     margin: 50px auto 0 auto;
+     max-width: 400px;
+ }
+
+ #top {
+     color: green;
+ }
+h1{
+    font-size: 50px;
+}
+h2{
+    font-size: 30px;
+}
+ .containerNew {
+     border: 5px solid;
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     height: 580px;
+     width: 50%;
+     transform: translate(-50%, -50%);
+     padding: 10px;
+ }
+
+ p {
+     margin: 15px 15px;
+ }
+
+ .landing {
+     text-align: center;
+ }
+
+ .scoresHeader {
+     position: absolute;
+     top: 15px;
+     left: 15px;
+ }
+
+ .timer {
+     position: absolute;
+     top: 15px;
+     right: 15px;
+ }
+
+ button {
+     display: inline-block;
+     margin: 10px;
+     cursor: pointer;
+     color: #fff;
+     background-color: #0b0c0c;
+     border-radius: 5px;
+     border: 0;
+     padding: 20px;
+ }
+#retry-button{
+    background-color: #1776b6;
+    color: #fcf5f5;
+    padding:20px;
+    border-radius: 5px;
+    border: 0;
+    cursor: pointer;
+}
+ button:hover {
+     background-color: #0b7a0f;
+ }
+
+ .options button {
+     display: block;
+ }
+
+ input[type="text"] {
+     font-size: 100%;
+ }
+
+ .hide {
+     display: none;
+ }
+
+ .feedback {
+     font-style: bold;
+     font-size: 120%;
+     margin-top: 20px;
+     padding-top: 15px;
+     color: #fcf5f5;
+     border-top: 2px solid #4B0082;
+ }
+
+ ol {
+     padding-left: 15px;
+     max-height: 600px;
+     overflow: auto;
+ }
+
+ li {
+     padding: 5px;
+     list-style: decimal inside none;
+ }
+
+ li:nth-child(odd) {
+     background-color: #432a6c;
+ }
+
+ @media screen and (max-width: 768px) {
+     .containerNew {
+         width: 80%;
+     }
+ }
+
+ @media screen and (max-width: 575px) {
+     .containerNew {
+         width: 90%;
+     }
+
+     .quiz,
+     .scores {
+         max-width: 90%;
+     }
+ }
+ .final-score-container{
+    background-color: #4B0082;
+    padding: 20px;
+    border: 1px solid;
+     border-radius:0 0 10px rgba(0,0,0,0.1) ;
+
+ }
+ #final-score{
+    font-size: 24px;
+    font-weight: bold;
+    color: antiquewhite;
+    
+ }
